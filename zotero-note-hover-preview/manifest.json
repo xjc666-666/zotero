@@ -1,0 +1,15 @@
+{
+  "manifest_version": 2,
+  "name": "Note Hover Preview",
+  "version": "1.0.0",
+  "description": "鼠标悬停在文献条目上时自动预览关联笔记内容，支持多条笔记分栏显示。",
+  "author": "Zotero Note Hover Preview",
+  "applications": {
+    "zotero": {
+      "id": "note-hover-preview@zotero.local",
+      "update_url": "https://www.zotero.org/support/dev/zotero_11_for_developers",
+      "strict_min_version": "7.0",
+      "strict_max_version": "11.*"
+    }
+  }
+}
